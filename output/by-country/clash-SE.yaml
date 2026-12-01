@@ -5,26 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xiaohe
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 02 - xiaohe
-  type: vless
-  server: ws.dhafhdtjdti.site
-  port: 2053
-  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.dhafhdtjdti.site
+  servername: ''
+- name: 🇸🇪 SE 02 - xiaohe
+  type: vless
+  server: 13.49.210.251
+  port: 2083
+  uuid: cdd6fdc9-6400-4545-aae1-e6d4d16bbab3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 13.49.210.251
   network: ws
   ws-opts:
-    path: /
+    path: /x46rfu
     headers:
-      Host: ws.dhafhdtjdti.site
+      Host: 13.49.210.251
 - name: 🇸🇪 SE 03 - xiaohe
   type: vmess
   server: 62.93.166.184
@@ -37,6 +41,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 04 - xiaohe
+  type: vless
+  server: my-site-7bmmxp6n.gcorecdn.com
+  port: 443
+  uuid: b7feb952-09d2-4b69-a658-9936b05c126c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: my-site-7bmmxp6n.gcorecdn.com
+  network: ws
+  ws-opts:
+    path: /mohmd7
+    headers:
+      Host: my-site-7bmmxp6n.gcorecdn.com
+- name: 🇸🇪 SE 05 - xiaohe
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 06 - xiaohe
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -46,8 +71,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 05 - xiaohe
+  servername: ''
+- name: 🇸🇪 SE 07 - xiaohe
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 08 - xiaohe
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 09 - xiaohe
   type: vless
   server: 5.178.109.174
   port: 14430
@@ -70,6 +113,10 @@ proxy-groups:
   - 🇸🇪 SE 03 - xiaohe
   - 🇸🇪 SE 04 - xiaohe
   - 🇸🇪 SE 05 - xiaohe
+  - 🇸🇪 SE 06 - xiaohe
+  - 🇸🇪 SE 07 - xiaohe
+  - 🇸🇪 SE 08 - xiaohe
+  - 🇸🇪 SE 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,5 +127,9 @@ proxy-groups:
   - 🇸🇪 SE 03 - xiaohe
   - 🇸🇪 SE 04 - xiaohe
   - 🇸🇪 SE 05 - xiaohe
+  - 🇸🇪 SE 06 - xiaohe
+  - 🇸🇪 SE 07 - xiaohe
+  - 🇸🇪 SE 08 - xiaohe
+  - 🇸🇪 SE 09 - xiaohe
 rules:
 - MATCH,PROXIES
