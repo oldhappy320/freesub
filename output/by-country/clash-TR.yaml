@@ -9,22 +9,18 @@ proxies:
   server: 45.92.219.110
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vless
-  server: 104.17.116.71
-  port: 8443
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
+  type: vmess
+  server: 155.103.70.195
+  port: 26779
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ztzo10e1uczs.pasargad7.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
-    headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
