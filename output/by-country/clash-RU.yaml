@@ -5,54 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  type: vless
-  server: 185.86.147.204
-  port: 14443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ras.rtkdvbr.cc
-  network: ws
-  ws-opts:
-    path: /euapws
-    headers:
-      Host: ras.rtkdvbr.cc
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: api.14887277.xyz
+  server: f776ae32.al4.hopnode.icu
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bioton-trade.ru
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  type: vless
-  server: api.14887277.xyz
-  port: 443
-  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bioton-trade.ru
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  reality-opts:
+    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
+  servername: f776ae32.al4.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,8 +30,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,7 +37,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
