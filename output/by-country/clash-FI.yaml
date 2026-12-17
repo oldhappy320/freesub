@@ -6,12 +6,16 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - xiaohe
   type: vless
   server: 65.109.182.74
@@ -21,13 +25,12 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 03 - xiaohe
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇫🇮 FI 04 - xiaohe
   type: vless
   server: 65.109.182.74
@@ -44,13 +47,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇮 FI 06 - xiaohe
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,7 +57,6 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
-  - 🇫🇮 FI 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,6 +67,5 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
-  - 🇫🇮 FI 06 - xiaohe
 rules:
 - MATCH,PROXIES
