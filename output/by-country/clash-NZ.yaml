@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.241.36.15
 - name: 🇳🇿 NZ 05 - xiaohe
   type: vmess
   server: 151.241.36.15
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.241.36.15
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
