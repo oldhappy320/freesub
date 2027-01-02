@@ -24,7 +24,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇲🇽 MX 03 - xiaohe
   type: ss
-  server: 151.242.20.9
+  server: 151.242.20.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -45,7 +45,7 @@ proxies:
   udp: true
 - name: 🇲🇽 MX 06 - xiaohe
   type: ss
-  server: 151.242.20.36
+  server: 151.242.20.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
