@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 172.111.130.15
+  servername: None
 - name: 🇷🇴 RO 03 - xiaohe
   type: vmess
   server: 172.111.130.8
